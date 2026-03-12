@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CALC-9000</title>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="scene">
+    <!-- Scanline overlay -->
+    <div class="scanlines"></div>
+
+    <div class="calculator" id="calculator">
+
+      <!-- Header brand -->
+      <div class="brand">
+        <span class="brand-name">CALC<span class="brand-accent">-9000</span></span>
+        <span class="brand-status"><span class="status-dot"></span>ONLINE</span>
+      </div>
+
+      <!-- Display area -->
+      <div class="display-wrap">
+        <div class="display-history" id="history">&nbsp;</div>
+        <div class="display-main" id="display">0</div>
+        <div class="display-decoration">
+          <span>◈ READY</span>
+          <span id="mode-label">DEC</span>
+        </div>
+      </div>
+
+      <!-- Button grid -->
+      <div class="buttons">
+
+        <!-- Row 1: utility -->
+        <button class="btn btn-util" data-action="clear" id="btn-clear">AC</button>
+        <button class="btn btn-util" data-action="sign">+/-</button>
+        <button class="btn btn-util" data-action="percent">%</button>
+        <button class="btn btn-op"   data-action="op" data-val="/">÷</button>
+
+        <!-- Row 2 -->
+        <button class="btn btn-num" data-action="num" data-val="7">7</button>
+        <button class="btn btn-num" data-action="num" data-val="8">8</button>
+        <button class="btn btn-num" data-action="num" data-val="9">9</button>
+        <button class="btn btn-op"  data-action="op" data-val="*">×</button>
+
+        <!-- Row 3 -->
+        <button class="btn btn-num" data-action="num" data-val="4">4</button>
+        <button class="btn btn-num" data-action="num" data-val="5">5</button>
+        <button class="btn btn-num" data-action="num" data-val="6">6</button>
+        <button class="btn btn-op"  data-action="op" data-val="-">−</button>
+
+        <!-- Row 4 -->
+        <button class="btn btn-num" data-action="num" data-val="1">1</button>
+        <button class="btn btn-num" data-action="num" data-val="2">2</button>
+        <button class="btn btn-num" data-action="num" data-val="3">3</button>
+        <button class="btn btn-op"  data-action="op" data-val="+">+</button>
+
+        <!-- Row 5 -->
+        <button class="btn btn-num btn-zero" data-action="num" data-val="0">0</button>
+        <button class="btn btn-num" data-action="dot">.</button>
+        <button class="btn btn-eq"  data-action="equals">=</button>
+
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
